@@ -1,0 +1,16 @@
+# Secrets — ne jamais versionner
+.env
+
+# Journaux produits par le script (ils contiennent des noms et numeros reels)
+*.log
+*.log.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
