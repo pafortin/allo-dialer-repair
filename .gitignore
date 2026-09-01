@@ -14,3 +14,6 @@ venv/
 
 # OS
 .DS_Store
+
+# archive de parité (nécessite sync-allo-jarvi, hors périmètre du dépôt)
+.parite/
